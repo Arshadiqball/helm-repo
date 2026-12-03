@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "charts.example",
+    "internal.example"
+  ],
+  "used": [
+    "charts.example"
+  ]
+}
